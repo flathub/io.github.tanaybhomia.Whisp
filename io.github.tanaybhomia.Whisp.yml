@@ -70,6 +70,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/tanaybhomia/Whisp.git
-        tag: v1.7.0
-        commit: c8f05d1177dbf3b3f6a683ee935a6d38c2dd48ca
+        tag: v1.8.0
+        commit: e28221b4258b4a5648016eb7d2d75df9e668444f
 
